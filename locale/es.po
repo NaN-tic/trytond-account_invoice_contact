@@ -45,3 +45,11 @@ msgstr "Configuración de facturas"
 msgctxt "view:account.invoice.configuration:"
 msgid "Invoice Configuration"
 msgstr "Configuración de facturas"
+
+msgctxt "model:account.invoice.configuration,string:"
+msgid "Account Invoice Configuration"
+msgstr "Configuración de facturas"
+
+msgctxt "model:account.invoice.configuration-party.relation.type,string:"
+msgid "Account Invoice Configuration - Party Relation Type"
+msgstr "Configuración de facturas - Tipo de relación entre terceros"
